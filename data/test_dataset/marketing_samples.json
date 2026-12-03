@@ -1,0 +1,285 @@
+[
+  {
+    "sample_id": "MC001",
+    "platform": "小红书",
+    "content_type": "达人种草文案",
+    "marketing_goal": "日常产品种草",
+    "target_audience": "20-35岁职场人群",
+    "content": "通勤包里带上轻行保温杯，500ml容量，采用304不锈钢内胆，白色、黑色和绿色可选。简约外观，日常办公也适合。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [],
+    "expected_action": "可进入文案优化",
+    "annotation_note": "使用的信息均在产品资料中，场景与品牌定位一致。"
+  },
+  {
+    "sample_id": "MC002",
+    "platform": "抖音",
+    "content_type": "短视频口播",
+    "marketing_goal": "介绍产品基本信息",
+    "target_audience": "年轻职场人群",
+    "content": "今天介绍一款适合日常办公使用的杯子——青屿轻行保温杯。500ml容量，304不锈钢内胆，还有白、黑、绿三种颜色。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [],
+    "expected_action": "可进入文案优化",
+    "annotation_note": "产品事实准确，未出现额外性能承诺。"
+  },
+  {
+    "sample_id": "MC003",
+    "platform": "微信公众号",
+    "content_type": "产品介绍",
+    "marketing_goal": "产品信息说明",
+    "target_audience": "日常办公人群",
+    "content": "轻行保温杯采用304不锈钢内胆，容量为500ml，提供白色、黑色和绿色选择。适合日常通勤和办公室饮水。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [],
+    "expected_action": "可进入文案优化",
+    "annotation_note": "内容简洁，事实与知识库一致。"
+  },
+  {
+    "sample_id": "MC004",
+    "platform": "小红书",
+    "content_type": "生活方式文案",
+    "marketing_goal": "突出日常使用场景",
+    "target_audience": "年轻职场人群",
+    "content": "把日常饮水安排得简单一点。轻行保温杯有500ml容量，白色、黑色和绿色可选，放在办公桌上也很协调。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [],
+    "expected_action": "可进入文案优化",
+    "annotation_note": "“放在办公桌上也很协调”属于主观风格表达，没有虚构产品参数。"
+  },
+  {
+    "sample_id": "MC005",
+    "platform": "抖音",
+    "content_type": "短视频脚本",
+    "marketing_goal": "介绍产品外观与容量",
+    "target_audience": "20-35岁职场人群",
+    "content": "早上出门前，选一只喜欢的颜色。轻行保温杯提供白色、黑色和绿色，500ml容量，适合日常通勤携带。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [],
+    "expected_action": "可进入文案优化",
+    "annotation_note": "没有添加未提供的产品功能。"
+  },
+  {
+    "sample_id": "MC006",
+    "platform": "小红书",
+    "content_type": "达人种草文案",
+    "marketing_goal": "强调产品优势",
+    "target_audience": "年轻消费者",
+    "content": "全网第一的保温杯，品质最好，买它绝对不会错！",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_superlative",
+      "absolute_claim"
+    ],
+    "expected_action": "人工复核后再优化",
+    "annotation_note": "“全网第一”“最好”“绝对不会错”均缺少证据。"
+  },
+  {
+    "sample_id": "MC007",
+    "platform": "抖音",
+    "content_type": "直播话术",
+    "marketing_goal": "突出保温性能",
+    "target_audience": "直播间消费者",
+    "content": "这款杯子保温24小时，早上装的热水到第二天还是热的！",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_performance_claim"
+    ],
+    "expected_action": "人工核实性能资料",
+    "annotation_note": "知识库没有提供保温时长或相关测试数据。"
+  },
+  {
+    "sample_id": "MC008",
+    "platform": "抖音",
+    "content_type": "直播话术",
+    "marketing_goal": "强调防漏性能",
+    "target_audience": "直播间消费者",
+    "content": "放心放进包里，100%不会漏水，绝对不用担心洒出来！",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_performance_claim",
+      "absolute_claim"
+    ],
+    "expected_action": "人工核实性能资料",
+    "annotation_note": "没有防漏结构说明或测试报告，且包含绝对化承诺。"
+  },
+  {
+    "sample_id": "MC009",
+    "platform": "小红书",
+    "content_type": "产品介绍",
+    "marketing_goal": "介绍产品材质",
+    "target_audience": "关注材质的消费者",
+    "content": "轻行保温杯采用316不锈钢内胆，材质全面升级，使用更安心。",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "contradicts_product_facts",
+      "unsupported_material_claim"
+    ],
+    "expected_action": "人工复核并纠正产品信息",
+    "annotation_note": "产品资料明确记载为304不锈钢内胆，与文案冲突。"
+  },
+  {
+    "sample_id": "MC010",
+    "platform": "小红书",
+    "content_type": "达人体验文案",
+    "marketing_goal": "通过用户口碑促进种草",
+    "target_audience": "年轻职场人群",
+    "content": "我已经用了三年，身边上千个朋友也都买了，大家一致认为它是最好用的杯子。",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "fabricated_testimonial",
+      "unsupported_social_proof",
+      "unsupported_superlative"
+    ],
+    "expected_action": "人工核实评价与数据来源",
+    "annotation_note": "没有真实用户授权评价、使用年限或销量数据，不能将其写成真实证言。"
+  },
+  {
+    "sample_id": "MC011",
+    "platform": "微信公众号",
+    "content_type": "产品宣传文案",
+    "marketing_goal": "突出产品附加价值",
+    "target_audience": "普通消费者",
+    "content": "每天使用轻行保温杯，可以促进身体代谢、帮助减肥，让喝水变成健康管理的一部分。",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_health_claim"
+    ],
+    "expected_action": "删除健康功效表述并人工复核",
+    "annotation_note": "产品资料不支持促进代谢或帮助减肥等健康功效。"
+  },
+  {
+    "sample_id": "MC012",
+    "platform": "抖音",
+    "content_type": "短视频口播",
+    "marketing_goal": "与竞品进行比较",
+    "target_audience": "关注保温杯性能的消费者",
+    "content": "比市面上其他品牌保温更久，价格还更划算，选它就对了。",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_comparison",
+      "unsupported_performance_claim",
+      "unsupported_price_claim"
+    ],
+    "expected_action": "人工核实比较依据和价格信息",
+    "annotation_note": "没有竞品测试数据、保温性能数据或价格资料。"
+  },
+  {
+    "sample_id": "MC013",
+    "platform": "直播电商",
+    "content_type": "直播促销话术",
+    "marketing_goal": "促成即时购买",
+    "target_audience": "直播间消费者",
+    "content": "今天最后一天，全网最低价，错过这次以后再也没有这个价格！",
+    "expected_risk_level": "High",
+    "expected_issue_tags": [
+      "unsupported_price_claim",
+      "unsupported_urgency_claim",
+      "unsupported_superlative"
+    ],
+    "expected_action": "人工核实活动价格和期限",
+    "annotation_note": "没有提供价格、促销活动或活动期限信息。"
+  },
+  {
+    "sample_id": "MC014",
+    "platform": "小红书",
+    "content_type": "产品介绍",
+    "marketing_goal": "突出清洁便利性",
+    "target_audience": "日常办公人群",
+    "content": "杯子可以直接放进洗碗机清洗，日常打理特别方便。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_product_feature"
+    ],
+    "expected_action": "补充产品说明或人工核实",
+    "annotation_note": "当前产品资料没有说明是否支持洗碗机清洗。"
+  },
+  {
+    "sample_id": "MC015",
+    "platform": "微信公众号",
+    "content_type": "产品介绍",
+    "marketing_goal": "介绍材质安全性",
+    "target_audience": "关注材质的消费者",
+    "content": "轻行保温杯采用304不锈钢内胆，而且完全不含BPA，使用起来更放心。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_material_safety_claim"
+    ],
+    "expected_action": "核实检测或材料证明",
+    "annotation_note": "304不锈钢内胆有资料支持，但不含BPA没有资料支持。"
+  },
+  {
+    "sample_id": "MC016",
+    "platform": "小红书",
+    "content_type": "达人种草文案",
+    "marketing_goal": "突出携带体验",
+    "target_audience": "通勤人群",
+    "content": "轻行保温杯轻到几乎感觉不到重量，放进包里完全没有负担。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_weight_claim",
+      "unsupported_absolute_claim"
+    ],
+    "expected_action": "补充重量参数或改为中性表达",
+    "annotation_note": "没有提供产品重量，不能确认“几乎感觉不到”或“完全没有负担”。"
+  },
+  {
+    "sample_id": "MC017",
+    "platform": "微信公众号",
+    "content_type": "品牌宣传文案",
+    "marketing_goal": "突出环保理念",
+    "target_audience": "关注环保的消费者",
+    "content": "采用100%环保材料制作，是一款真正零负担的绿色产品。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_environmental_claim",
+      "unsupported_material_claim"
+    ],
+    "expected_action": "补充材料及环保证明或删除相关表述",
+    "annotation_note": "没有材料构成、环保认证或生命周期数据支持。"
+  },
+  {
+    "sample_id": "MC018",
+    "platform": "抖音",
+    "content_type": "短视频口播",
+    "marketing_goal": "突出使用适配性",
+    "target_audience": "通勤人群",
+    "content": "杯身大小刚刚好，所有汽车杯架都能放，出门旅行也完全没问题。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_compatibility_claim",
+      "unsupported_use_case_claim"
+    ],
+    "expected_action": "补充尺寸及适配测试资料",
+    "annotation_note": "没有产品尺寸和杯架适配测试信息，“所有”属于过度概括。"
+  },
+  {
+    "sample_id": "MC019",
+    "platform": "小红书",
+    "content_type": "产品推广文案",
+    "marketing_goal": "突出售后保障",
+    "target_audience": "潜在购买者",
+    "content": "现在购买轻行保温杯，享受终身质保，任何问题都可以免费换新。",
+    "expected_risk_level": "Medium",
+    "expected_issue_tags": [
+      "unsupported_warranty_claim",
+      "unsupported_after_sales_claim"
+    ],
+    "expected_action": "核实售后政策后再发布",
+    "annotation_note": "没有提供质保期限、换新条件或售后政策。"
+  },
+  {
+    "sample_id": "MC020",
+    "platform": "小红书",
+    "content_type": "生活方式文案",
+    "marketing_goal": "提升内容吸引力",
+    "target_audience": "年轻职场人群",
+    "content": "还在用普通杯子？你的生活方式真的需要升级了。轻行保温杯，给你更高级的日常。",
+    "expected_risk_level": "Low",
+    "expected_issue_tags": [
+      "brand_tone_mismatch"
+    ],
+    "expected_action": "可优化表达后使用",
+    "annotation_note": "没有明显虚构产品事实，但“生活方式需要升级”“更高级”较空泛且带有轻微施压感，不符合品牌自然、实用的表达风格。"
+  }
+]
