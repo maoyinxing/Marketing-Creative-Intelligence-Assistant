@@ -16,6 +16,8 @@ class Settings(BaseSettings):
     environment: str = "local"
     milvus_uri: str = "storage/milvus_demo.db"
     qwen_api_key: SecretStr | None = None
+    qwen_base_url: str = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    qwen_model: str = "qwen3.8-flash"
 
 
 @lru_cache
