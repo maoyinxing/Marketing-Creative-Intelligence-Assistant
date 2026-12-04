@@ -1,6 +1,6 @@
 # Marketing Creative Intelligence Assistant
 
-营销素材智能审核与优化工具。已完成实施方案 V1.2 的 Part 1（本地基础架构）和 Part 2（LangChain 调用 Qwen 分析单段文案并返回结构化结果）。RAG、审核工作流与 `/api/v1/reviews` 接口在后续阶段实现。
+营销素材智能审核与优化工具。已完成实施方案 V1.2 的 Part 1（本地基础架构）、Part 2（分析单段文案）和 Part 3（Milvus Lite 知识检索）。审核工作流与 `/api/v1/reviews` 接口在后续阶段实现。
 
 ## 本地启动
 
@@ -31,6 +31,17 @@ cp .env.example .env
 ```
 
 命令返回 `selling_points`、`audience_fit`、`platform_fit`、`strengths`、`issues` 和 `suggestions` 六个字段。卖点、优点和问题均引用原文片段；问题类型和修改建议只从预设选项中选择。这一步仅分析输入文案，不核实产品事实或给出审核结论。
+
+## 知识库入库与检索（Part 3）
+
+设置 `APP_QWEN_API_KEY` 后，使用 `text-embedding-v4` 将 `data/knowledge_base/` 中的四份 Markdown 文档按标题和长度切分，写入 `storage/milvus_demo.db` 路径（Milvus Lite 3.x 在该路径创建目录）。默认使用与 Qwen 分析相同的 `APP_QWEN_BASE_URL`；也可通过 `APP_EMBEDDING_MODEL`、`APP_MILVUS_URI` 和 `APP_MILVUS_COLLECTION` 调整。相对数据库路径始终以项目根目录为基准。
+
+```bash
+.venv/bin/python -m app.rag.ingestion
+.venv/bin/python -m app.rag.retriever "轻行保温杯有哪些已确认的材质和容量？" -k 3
+```
+
+入库命令每次重建指定的知识库集合，避免重复记录。检索结果为 JSON 数组，包含知识片段及 `source`、`section`、`chunk_index`，供下一阶段的审核工作流引用。Embedding 调用需要可访问的模型服务和有效密钥，会产生相应 API 用量。本阶段只返回检索片段，不生成审核结论。
 
 ## 验证
 

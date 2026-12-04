@@ -25,7 +25,7 @@ marketing-creative-assistant-data/
 ## 使用建议
 
 1. 将 `knowledge_base/` 下的 Markdown 文件加载到 LangChain 文档加载流程。
-2. 对文档进行切分、Embedding，并写入本地 ChromaDB。
+2. 对文档进行切分、Embedding，并写入本地 Milvus Lite。
 3. 逐条读取 `test_dataset/marketing_samples.json`，把 `content` 作为待审核素材输入 LangGraph。
 4. 将模型输出的风险等级和标签与 `expected_risk_level`、`expected_issue_tags` 对比，作为初步测试。
 5. 评估时允许模型给出额外解释，但不要把本文件的预期标签当成真实法律结论。

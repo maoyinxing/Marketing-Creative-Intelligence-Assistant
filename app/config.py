@@ -15,9 +15,11 @@ class Settings(BaseSettings):
     app_name: str = "Marketing Creative Intelligence Assistant"
     environment: str = "local"
     milvus_uri: str = "storage/milvus_demo.db"
+    milvus_collection: str = "marketing_knowledge"
     qwen_api_key: SecretStr | None = None
     qwen_base_url: str = "https://dashscope.aliyuncs.com/compatible-mode/v1"
     qwen_model: str = "qwen3.8-flash"
+    embedding_model: str = "text-embedding-v4"
 
 
 @lru_cache
